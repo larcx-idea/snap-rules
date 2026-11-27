@@ -1,0 +1,1423 @@
+{
+ "schema": 1,
+ "version": "0.1.0",
+ "sources_checked": "2026-11-27",
+ "repo": "larcx-idea/snap-rules",
+ "disclaimer": "Not an official USDA or state determination. Verdicts come from public waiver text applied to crowd-sourced product data and can be wrong. When in doubt, check the package and your state's guidance.",
+ "generic_reasons": [
+  "Not a drink.",
+  "Not a packaged dessert.",
+  "Not an alcoholic beverage.",
+  "Not an energy drink.",
+  "Not candy, a sweetened drink, an energy drink or a dessert.",
+  "Not labeled as a supplement.",
+  "Not sold as candy."
+ ],
+ "definitions": {
+  "federal_alcohol": {
+   "title": "Alcoholic beverages (federal)",
+   "category": "alcohol",
+   "default": "Not an alcoholic beverage.",
+   "source": "7 U.S.C. 2012(k): SNAP 'food' excludes alcoholic beverages."
+  },
+  "federal_supplement": {
+   "title": "Vitamins and supplements (federal)",
+   "category": "supplement",
+   "default": "Not labeled as a supplement.",
+   "source": "FNS: items with a Supplement Facts label are supplements and not SNAP-eligible."
+  },
+  "sst_candy": {
+   "title": "Candy (multistate SST definition)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Streamlined Sales and Use Tax Agreement, Library of Definitions: 'candy'."
+  },
+  "id_candy": {
+   "title": "Candy (Idaho HB 109)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Idaho House Bill 109 (2025)"
+  },
+  "in_candy": {
+   "title": "Candy (Indiana)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Indiana FSSA Smart SNAP page"
+  },
+  "nd_candy": {
+   "title": "Candy (North Dakota)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "ND HHS Healthy Choice Waiver page"
+  },
+  "ok_candy": {
+   "title": "Candy (Oklahoma)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "OKDHS Healthy Food Waiver page"
+  },
+  "tx_candy": {
+   "title": "Candy (Texas SB 379)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Texas HHS SNAP purchase restrictions page"
+  },
+  "ne_candy": {
+   "title": "Candy (Nebraska)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Nebraska DHHS Healthy Choices Waiver page"
+  },
+  "mt_candy": {
+   "title": "Candy (Montana)",
+   "category": "candy",
+   "default": "Not sold as candy.",
+   "source": "Montana DPHHS SNAP Food Restriction page"
+  },
+  "sst_soft_drink": {
+   "title": "Soft drinks (multistate SST definition)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Streamlined Sales and Use Tax Agreement, Library of Definitions: 'soft drinks'."
+  },
+  "id_soda": {
+   "title": "Soda (Idaho HB 109)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Idaho House Bill 109 (2025)"
+  },
+  "in_sugary_drink": {
+   "title": "Sugary drinks (Indiana)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Indiana FSSA Smart SNAP page"
+  },
+  "tx_sweetened_drink": {
+   "title": "Sweetened drinks (Texas SB 379)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Texas HHS SNAP purchase restrictions page"
+  },
+  "nd_sweetened_drink": {
+   "title": "Sweetened drinks (North Dakota)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "ND HHS Healthy Choice Waiver page"
+  },
+  "ok_soft_drink": {
+   "title": "Soft drinks (Oklahoma)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "OKDHS Healthy Food Waiver page"
+  },
+  "ne_soda": {
+   "title": "Soda (Nebraska)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Nebraska DHHS Healthy Choices Waiver page"
+  },
+  "va_carbonated_sweet": {
+   "title": "Sweetened carbonated drinks (Virginia)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Virginia DSS SNAP Healthy page"
+  },
+  "mt_high_sugar_beverage": {
+   "title": "High-sugar beverages (Montana)",
+   "category": "soft_drink",
+   "default": "Not a drink.",
+   "source": "Montana DPHHS SNAP Food Restriction page"
+  },
+  "energy_generic": {
+   "title": "Energy drinks (common reading)",
+   "category": "energy_drink",
+   "default": "Not an energy drink.",
+   "source": "No state text transcribed; flags drinks sold as energy drinks or containing taurine/guarana."
+  },
+  "ne_energy": {
+   "title": "Energy drinks (Nebraska)",
+   "category": "energy_drink",
+   "default": "Not an energy drink.",
+   "source": "Nebraska DHHS Healthy Choices Waiver page"
+  },
+  "nd_energy": {
+   "title": "Energy drinks (North Dakota)",
+   "category": "energy_drink",
+   "default": "Not an energy drink.",
+   "source": "ND HHS Healthy Choice Waiver page"
+  },
+  "mt_energy": {
+   "title": "Energy drinks (Montana)",
+   "category": "energy_drink",
+   "default": "Not an energy drink.",
+   "source": "Montana DPHHS SNAP Food Restriction page"
+  },
+  "mt_prepared_dessert": {
+   "title": "Shelf-stable prepared desserts (Montana)",
+   "category": "dessert",
+   "default": "Not a packaged dessert.",
+   "source": "Montana DPHHS SNAP Food Restriction page"
+  },
+  "dessert_undefined": {
+   "title": "Prepared desserts (no published definition)",
+   "category": "dessert",
+   "default": "Not a packaged dessert.",
+   "source": "State lists the category without a definition we could find."
+  },
+  "watchlist": {
+   "title": "Restricted sweets and drinks (definitions not transcribed)",
+   "category": "watchlist",
+   "default": "Not candy, a sweetened drink, an energy drink or a dessert.",
+   "source": "Category list or definitions not transcribed yet."
+  }
+ },
+ "federal": [
+  {
+   "id": "US-alcohol",
+   "state": "US",
+   "category": "alcohol",
+   "title": "Alcoholic beverages",
+   "definition": "federal_alcohol",
+   "effective": "1964-08-31",
+   "effective_exact": true,
+   "vacated": null,
+   "verification": "transcribed",
+   "note": "",
+   "citation": {
+    "title": "7 U.S.C. 2012(k), definition of 'food'",
+    "url": "https://www.law.cornell.edu/uscode/text/7/2012",
+    "excerpt": "'Food' means any food or food product for home consumption except alcoholic beverages, tobacco, and hot foods."
+   },
+   "restricted_examples": [
+    "Beer, wine, hard seltzer, liquor"
+   ],
+   "allowed_examples": []
+  },
+  {
+   "id": "US-supplement",
+   "state": "US",
+   "category": "supplement",
+   "title": "Vitamins and supplements",
+   "definition": "federal_supplement",
+   "effective": "1964-08-31",
+   "effective_exact": true,
+   "vacated": null,
+   "verification": "transcribed",
+   "note": "",
+   "citation": {
+    "title": "USDA FNS: What can SNAP buy?",
+    "url": "https://www.fns.usda.gov/snap/eligible-food-items",
+    "excerpt": "SNAP households cannot use benefits to buy beer, wine, liquor, cigarettes or tobacco, vitamins, medicines and supplements (anything with a Supplement Facts label), live animals, hot foods, or non-food items."
+   },
+   "restricted_examples": [
+    "Anything with a 'Supplement Facts' label (vitamins, many energy shots)"
+   ],
+   "allowed_examples": [
+    "Energy drinks and protein bars with a 'Nutrition Facts' label (unless a state rule covers them)"
+   ]
+  }
+ ],
+ "states": {
+  "AR": {
+   "name": "Arkansas",
+   "rules": [
+    {
+     "id": "AR-soft-drink",
+     "state": "AR",
+     "category": "soft_drink",
+     "title": "Soda, juice drinks under 50% juice, other unhealthy drinks",
+     "definition": "sst_soft_drink",
+     "effective": "2026-07-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "FNS lists soda, fruit and vegetable drinks with less than 50% natural juice, and 'unhealthy drinks'. Arkansas' own definitions are not transcribed; the SST soft-drink wording is assumed.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Regular and diet soda",
+      "Sweetened tea, lemonade, sports drinks, energy drinks",
+      "Juice drinks that are half juice or less"
+     ],
+     "allowed_examples": [
+      "Milk and milk substitutes, chocolate milk",
+      "Drinks over 50% juice, 100% juice",
+      "Plain or unsweetened sparkling water"
+     ]
+    },
+    {
+     "id": "AR-energy",
+     "state": "AR",
+     "category": "energy_drink",
+     "title": "Energy drinks",
+     "definition": "energy_generic",
+     "effective": "2026-07-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "The FNS summary lists energy drinks for Arkansas. No Arkansas definition is transcribed, so drinks sold as energy drinks or containing taurine or guarana are flagged for a human check.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Energy drinks"
+     ],
+     "allowed_examples": []
+    },
+    {
+     "id": "AR-candy",
+     "state": "AR",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "sst_candy",
+     "effective": "2026-07-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "Definition assumed from the SST wording.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Chocolate bars without flour (Snickers, Reese's, Hershey's)",
+      "Gummies, hard candy, gum, mints"
+     ],
+     "allowed_examples": [
+      "Check flour-containing candy with the state"
+     ]
+    }
+   ]
+  },
+  "CO": {
+   "name": "Colorado",
+   "rules": [
+    {
+     "id": "CO-soft-drink",
+     "state": "CO",
+     "category": "soft_drink",
+     "title": "Soft drinks",
+     "definition": "sst_soft_drink",
+     "effective": null,
+     "effective_exact": true,
+     "vacated": "2026-06-22",
+     "verification": "assumed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    }
+   ]
+  },
+  "FL": {
+   "name": "Florida",
+   "rules": [
+    {
+     "id": "FL-soda",
+     "state": "FL",
+     "category": "soft_drink",
+     "title": "Soda",
+     "definition": "sst_soft_drink",
+     "effective": "2026-04-20",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "Florida lists the category without a definition; SST wording assumed.",
+     "citation": {
+      "title": "Florida Healthy SNAP",
+      "url": "https://healthysnap.myflfamilies.com/",
+      "excerpt": "Restricted from April 20, 2026: soda, energy drinks, candy, and ultra-processed prepared desserts. The page lists the categories without definitions."
+     },
+     "restricted_examples": [
+      "Regular and diet soda"
+     ],
+     "allowed_examples": [
+      "Milk, 100% juice, plain water"
+     ]
+    },
+    {
+     "id": "FL-energy",
+     "state": "FL",
+     "category": "energy_drink",
+     "title": "Energy drinks",
+     "definition": "energy_generic",
+     "effective": "2026-04-20",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "No definition published; drinks sold as energy drinks or containing taurine/guarana are flagged.",
+     "citation": {
+      "title": "Florida Healthy SNAP",
+      "url": "https://healthysnap.myflfamilies.com/",
+      "excerpt": "Restricted from April 20, 2026: soda, energy drinks, candy, and ultra-processed prepared desserts. The page lists the categories without definitions."
+     },
+     "restricted_examples": [
+      "Energy drinks (Red Bull, Monster, Celsius)"
+     ],
+     "allowed_examples": []
+    },
+    {
+     "id": "FL-candy",
+     "state": "FL",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "sst_candy",
+     "effective": "2026-04-20",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "No definition published; SST wording assumed.",
+     "citation": {
+      "title": "Florida Healthy SNAP",
+      "url": "https://healthysnap.myflfamilies.com/",
+      "excerpt": "Restricted from April 20, 2026: soda, energy drinks, candy, and ultra-processed prepared desserts. The page lists the categories without definitions."
+     },
+     "restricted_examples": [
+      "Chocolate bars without flour (Snickers, Reese's, Hershey's)",
+      "Gummies, hard candy, gum, mints"
+     ],
+     "allowed_examples": [
+      "Check flour-containing candy with the state"
+     ]
+    },
+    {
+     "id": "FL-dessert",
+     "state": "FL",
+     "category": "dessert",
+     "title": "Ultra-processed prepared desserts",
+     "definition": "dessert_undefined",
+     "effective": "2026-04-20",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Listed by name only; every packaged dessert is flagged for a human check.",
+     "citation": {
+      "title": "Florida Healthy SNAP",
+      "url": "https://healthysnap.myflfamilies.com/",
+      "excerpt": "Restricted from April 20, 2026: soda, energy drinks, candy, and ultra-processed prepared desserts. The page lists the categories without definitions."
+     },
+     "restricted_examples": [
+      "Possibly packaged cakes, cookies, pastries: check state guidance"
+     ],
+     "allowed_examples": []
+    }
+   ]
+  },
+  "HI": {
+   "name": "Hawaii",
+   "rules": [
+    {
+     "id": "HI-watchlist",
+     "state": "HI",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2027-04-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Apr 1, 2027.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "IA": {
+   "name": "Iowa",
+   "rules": [
+    {
+     "id": "IA-candy",
+     "state": "IA",
+     "category": "candy",
+     "title": "Candy (taxable food)",
+     "definition": "sst_candy",
+     "effective": "2026-01-01",
+     "effective_exact": true,
+     "vacated": "2026-06-22",
+     "verification": "transcribed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "Iowa waiver (all items taxable under Iowa sales-tax law, which uses the SST definitions); vacated",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "Iowa restricted foods that are taxable in Iowa, including candy and soft drinks as defined in Iowa Code ch. 423."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    },
+    {
+     "id": "IA-soft-drink",
+     "state": "IA",
+     "category": "soft_drink",
+     "title": "Soft drinks (taxable food)",
+     "definition": "sst_soft_drink",
+     "effective": "2026-01-01",
+     "effective_exact": true,
+     "vacated": "2026-06-22",
+     "verification": "transcribed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "Iowa waiver (all items taxable under Iowa sales-tax law, which uses the SST definitions); vacated",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "Iowa restricted foods that are taxable in Iowa, including candy and soft drinks as defined in Iowa Code ch. 423."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    }
+   ]
+  },
+  "ID": {
+   "name": "Idaho",
+   "rules": [
+    {
+     "id": "ID-candy",
+     "state": "ID",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "id_candy",
+     "effective": "2026-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Idaho DHW SNAP retailer information page (Idaho House Bill 109, 2025)",
+      "url": "https://healthandwelfare.idaho.gov/providers/snap-candy-and-soda-restrictions/idaho-snap-retailer-information-page",
+      "excerpt": "Candy: 'a preparation of sugar, honey, or other natural or artificial sweeteners' combined with chocolate, fruits, nuts, or other ingredients or flavorings in 'the form of confections, bars, drops, or pieces'; shall not include any preparation containing flour and shall require no refrigeration. Soda: 'any nonalcoholic beverage that contains natural or artificial sweeteners', except beverages that contain milk or milk substitutes, are greater than 50% juice by volume, or require preparation (powders, concentrates). No medical exemptions. The state calls its matrices 'not product specific'."
+     },
+     "restricted_examples": [
+      "Chocolate bars without flour (Snickers, Reese's, Hershey's)",
+      "Gummies, hard candy, gum, mints"
+     ],
+     "allowed_examples": [
+      "Candy that contains flour (Kit Kat, Twix, Twizzlers)",
+      "Granola bars with flour, cookies, ice cream bars"
+     ]
+    },
+    {
+     "id": "ID-soda",
+     "state": "ID",
+     "category": "soft_drink",
+     "title": "Soda",
+     "definition": "id_soda",
+     "effective": "2026-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Idaho DHW SNAP retailer information page (Idaho House Bill 109, 2025)",
+      "url": "https://healthandwelfare.idaho.gov/providers/snap-candy-and-soda-restrictions/idaho-snap-retailer-information-page",
+      "excerpt": "Candy: 'a preparation of sugar, honey, or other natural or artificial sweeteners' combined with chocolate, fruits, nuts, or other ingredients or flavorings in 'the form of confections, bars, drops, or pieces'; shall not include any preparation containing flour and shall require no refrigeration. Soda: 'any nonalcoholic beverage that contains natural or artificial sweeteners', except beverages that contain milk or milk substitutes, are greater than 50% juice by volume, or require preparation (powders, concentrates). No medical exemptions. The state calls its matrices 'not product specific'."
+     },
+     "restricted_examples": [
+      "Regular and diet soda",
+      "Sweetened tea, lemonade, sports drinks, energy drinks",
+      "Juice drinks that are half juice or less",
+      "Electrolyte drinks like Pedialyte (no medical exemption)"
+     ],
+     "allowed_examples": [
+      "Milk and milk substitutes, chocolate milk",
+      "Drinks over 50% juice, 100% juice",
+      "Plain or unsweetened sparkling water",
+      "Powders and concentrates that must be mixed"
+     ]
+    }
+   ]
+  },
+  "IN": {
+   "name": "Indiana",
+   "rules": [
+    {
+     "id": "IN-candy",
+     "state": "IN",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "in_candy",
+     "effective": "2026-01-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "Indiana's page omits the flour exception, so flour-containing candy is flagged for a human check.",
+     "citation": {
+      "title": "Indiana FSSA Smart SNAP page (Executive Order 25-55; FNS approval May 22, 2025)",
+      "url": "https://www.in.gov/fssa/dfr/snap-food-assistance/smart-snap/",
+      "excerpt": "Candy: a preparation of sugar, honey, or other natural or artificial sweeteners in combination with chocolate, fruits, nuts or other ingredients or flavorings, in bars, drops, or pieces, excluding any preparation requiring refrigeration (the page does not mention flour). Sugary drinks: non-alcoholic beverages that contain natural or artificial sweeteners, excluding milk or milk products, soy, rice or similar milk substitutes, and drinks exclusively naturally sweetened with fruit or vegetable juice."
+     },
+     "restricted_examples": [
+      "Chocolate bars without flour (Snickers, Reese's, Hershey's)",
+      "Gummies, hard candy, gum, mints"
+     ],
+     "allowed_examples": [
+      "Refrigerated treats",
+      "Cookies, granola bars"
+     ]
+    },
+    {
+     "id": "IN-sugary-drink",
+     "state": "IN",
+     "category": "soft_drink",
+     "title": "Sugary drinks",
+     "definition": "in_sugary_drink",
+     "effective": "2026-01-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Indiana FSSA Smart SNAP page (Executive Order 25-55; FNS approval May 22, 2025)",
+      "url": "https://www.in.gov/fssa/dfr/snap-food-assistance/smart-snap/",
+      "excerpt": "Candy: a preparation of sugar, honey, or other natural or artificial sweeteners in combination with chocolate, fruits, nuts or other ingredients or flavorings, in bars, drops, or pieces, excluding any preparation requiring refrigeration (the page does not mention flour). Sugary drinks: non-alcoholic beverages that contain natural or artificial sweeteners, excluding milk or milk products, soy, rice or similar milk substitutes, and drinks exclusively naturally sweetened with fruit or vegetable juice."
+     },
+     "restricted_examples": [
+      "Soda, sports drinks, energy drinks",
+      "Juice drinks with added sugar (no juice-% exception)"
+     ],
+     "allowed_examples": [
+      "Milk and milk substitutes",
+      "100% juice and drinks sweetened only by juice",
+      "Unsweetened water"
+     ]
+    }
+   ]
+  },
+  "KS": {
+   "name": "Kansas",
+   "rules": [
+    {
+     "id": "KS-watchlist",
+     "state": "KS",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2027-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Feb 15, 2027.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "LA": {
+   "name": "Louisiana",
+   "rules": [
+    {
+     "id": "LA-soft-drink",
+     "state": "LA",
+     "category": "soft_drink",
+     "title": "Soft drinks",
+     "definition": "sst_soft_drink",
+     "effective": "2026-02-18",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "FNS target implementation date Feb 18, 2026; Louisiana's own definitions are not transcribed.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Regular and diet soda",
+      "Sweetened tea, lemonade, sports drinks, energy drinks",
+      "Juice drinks that are half juice or less"
+     ],
+     "allowed_examples": [
+      "Milk and milk substitutes, chocolate milk",
+      "Drinks over 50% juice, 100% juice",
+      "Plain or unsweetened sparkling water"
+     ]
+    },
+    {
+     "id": "LA-energy",
+     "state": "LA",
+     "category": "energy_drink",
+     "title": "Energy drinks",
+     "definition": "energy_generic",
+     "effective": "2026-02-18",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Energy drinks"
+     ],
+     "allowed_examples": []
+    },
+    {
+     "id": "LA-candy",
+     "state": "LA",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "sst_candy",
+     "effective": "2026-02-18",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Chocolate bars without flour (Snickers, Reese's, Hershey's)",
+      "Gummies, hard candy, gum, mints"
+     ],
+     "allowed_examples": [
+      "Check flour-containing candy with the state"
+     ]
+    }
+   ]
+  },
+  "MO": {
+   "name": "Missouri",
+   "rules": [
+    {
+     "id": "MO-watchlist",
+     "state": "MO",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2027-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Feb 15, 2027.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "MT": {
+   "name": "Montana",
+   "rules": [
+    {
+     "id": "MT-candy",
+     "state": "MT",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "mt_candy",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Montana DPHHS SNAP Food Restriction page",
+      "url": "https://dphhs.mt.gov/hcsd/snap/SNAP-Food-Restriction",
+      "excerpt": "Candy: a shelf-stable preparation of sugar, honey, or other nutritive or non-nutritive sweeteners in combination with chocolate, fruits, nuts, or other ingredients or flavorings, in bars, drops, or pieces, with no flour exception (excludes baking ingredients, unsweetened fruit snacks, granola, nut/fruit trail mix, protein and meal-replacement bars). High-sugar beverages: carbonated or flat-water drinks with more than 10 g sugar per 8 fl oz (excludes artificially sweetened drinks, over 50% juice, meal replacements, medical electrolyte drinks, milk and substitutes). Energy drinks: more than 6 mg caffeine per fl oz or 140 mg per container plus a stimulant: taurine, guarana, glucuronolactone, ginseng, yerba mate, or other stimulants including herbal stimulants (coffee, tea and substantially coffee- or tea-based drinks excluded). Shelf-stable prepared desserts: pre-packaged sweet food intended for immediate consumption (not store-made bakery items)."
+     },
+     "restricted_examples": [
+      "Candy bars (with or without flour), gummies, gum, mints"
+     ],
+     "allowed_examples": [
+      "Baking ingredients",
+      "Granola, protein and meal-replacement bars",
+      "Nut or fruit trail mix"
+     ]
+    },
+    {
+     "id": "MT-beverage",
+     "state": "MT",
+     "category": "soft_drink",
+     "title": "High-sugar beverages",
+     "definition": "mt_high_sugar_beverage",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Montana DPHHS SNAP Food Restriction page",
+      "url": "https://dphhs.mt.gov/hcsd/snap/SNAP-Food-Restriction",
+      "excerpt": "Candy: a shelf-stable preparation of sugar, honey, or other nutritive or non-nutritive sweeteners in combination with chocolate, fruits, nuts, or other ingredients or flavorings, in bars, drops, or pieces, with no flour exception (excludes baking ingredients, unsweetened fruit snacks, granola, nut/fruit trail mix, protein and meal-replacement bars). High-sugar beverages: carbonated or flat-water drinks with more than 10 g sugar per 8 fl oz (excludes artificially sweetened drinks, over 50% juice, meal replacements, medical electrolyte drinks, milk and substitutes). Energy drinks: more than 6 mg caffeine per fl oz or 140 mg per container plus a stimulant: taurine, guarana, glucuronolactone, ginseng, yerba mate, or other stimulants including herbal stimulants (coffee, tea and substantially coffee- or tea-based drinks excluded). Shelf-stable prepared desserts: pre-packaged sweet food intended for immediate consumption (not store-made bakery items)."
+     },
+     "restricted_examples": [
+      "Regular soda, sweet tea, lemonade, sports drinks over 10 g sugar per 8 fl oz"
+     ],
+     "allowed_examples": [
+      "Diet and zero-sugar drinks",
+      "Over 50% juice",
+      "Milk, meal replacements, Pedialyte-type drinks"
+     ]
+    },
+    {
+     "id": "MT-energy",
+     "state": "MT",
+     "category": "energy_drink",
+     "title": "Energy drinks",
+     "definition": "mt_energy",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Montana DPHHS SNAP Food Restriction page",
+      "url": "https://dphhs.mt.gov/hcsd/snap/SNAP-Food-Restriction",
+      "excerpt": "Candy: a shelf-stable preparation of sugar, honey, or other nutritive or non-nutritive sweeteners in combination with chocolate, fruits, nuts, or other ingredients or flavorings, in bars, drops, or pieces, with no flour exception (excludes baking ingredients, unsweetened fruit snacks, granola, nut/fruit trail mix, protein and meal-replacement bars). High-sugar beverages: carbonated or flat-water drinks with more than 10 g sugar per 8 fl oz (excludes artificially sweetened drinks, over 50% juice, meal replacements, medical electrolyte drinks, milk and substitutes). Energy drinks: more than 6 mg caffeine per fl oz or 140 mg per container plus a stimulant: taurine, guarana, glucuronolactone, ginseng, yerba mate, or other stimulants including herbal stimulants (coffee, tea and substantially coffee- or tea-based drinks excluded). Shelf-stable prepared desserts: pre-packaged sweet food intended for immediate consumption (not store-made bakery items)."
+     },
+     "restricted_examples": [
+      "Energy drinks with taurine, guarana or ginseng and high caffeine"
+     ],
+     "allowed_examples": [
+      "Coffee and tea drinks (unless high in sugar)"
+     ]
+    },
+    {
+     "id": "MT-dessert",
+     "state": "MT",
+     "category": "dessert",
+     "title": "Shelf-stable prepared desserts",
+     "definition": "mt_prepared_dessert",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Montana DPHHS SNAP Food Restriction page",
+      "url": "https://dphhs.mt.gov/hcsd/snap/SNAP-Food-Restriction",
+      "excerpt": "Candy: a shelf-stable preparation of sugar, honey, or other nutritive or non-nutritive sweeteners in combination with chocolate, fruits, nuts, or other ingredients or flavorings, in bars, drops, or pieces, with no flour exception (excludes baking ingredients, unsweetened fruit snacks, granola, nut/fruit trail mix, protein and meal-replacement bars). High-sugar beverages: carbonated or flat-water drinks with more than 10 g sugar per 8 fl oz (excludes artificially sweetened drinks, over 50% juice, meal replacements, medical electrolyte drinks, milk and substitutes). Energy drinks: more than 6 mg caffeine per fl oz or 140 mg per container plus a stimulant: taurine, guarana, glucuronolactone, ginseng, yerba mate, or other stimulants including herbal stimulants (coffee, tea and substantially coffee- or tea-based drinks excluded). Shelf-stable prepared desserts: pre-packaged sweet food intended for immediate consumption (not store-made bakery items)."
+     },
+     "restricted_examples": [
+      "Packaged cookies, snack cakes, honey buns, pudding cups"
+     ],
+     "allowed_examples": [
+      "Store-made bakery items",
+      "Frozen desserts (not shelf-stable)"
+     ]
+    }
+   ]
+  },
+  "ND": {
+   "name": "North Dakota",
+   "rules": [
+    {
+     "id": "ND-sweetened-drink",
+     "state": "ND",
+     "category": "soft_drink",
+     "title": "Sweetened drinks",
+     "definition": "nd_sweetened_drink",
+     "effective": "2026-11-01",
+     "effective_exact": false,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "The state says 'beginning November 2026' without a day.",
+     "citation": {
+      "title": "ND HHS SNAP Healthy Choice Waiver page",
+      "url": "https://www.hhs.nd.gov/snap-healthy-choice-waiver",
+      "excerpt": "Sweetened drinks: five grams or more of added sugar or any amount of artificial sweetener and/or less than 50% juice, including drink mixes. Energy drinks, shots or mixes: 65 mg or more caffeine per 8 oz, or stimulants such as fortified caffeine, guarana, glucuronolactone, ginseng or taurine. Candy: products marketed or sold as candy, plus non-bakery items coated in chocolate, yogurt or candy coating. Protein, granola and cereal bars and baking ingredients are allowed."
+     },
+     "restricted_examples": [
+      "Soda (regular and diet), sweet tea, sports drinks, drink mixes"
+     ],
+     "allowed_examples": [
+      "Over 50% juice",
+      "Milk and substitutes",
+      "Unsweetened drinks"
+     ]
+    },
+    {
+     "id": "ND-energy",
+     "state": "ND",
+     "category": "energy_drink",
+     "title": "Energy drinks, shots and mixes",
+     "definition": "nd_energy",
+     "effective": "2026-11-01",
+     "effective_exact": false,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "ND HHS SNAP Healthy Choice Waiver page",
+      "url": "https://www.hhs.nd.gov/snap-healthy-choice-waiver",
+      "excerpt": "Sweetened drinks: five grams or more of added sugar or any amount of artificial sweetener and/or less than 50% juice, including drink mixes. Energy drinks, shots or mixes: 65 mg or more caffeine per 8 oz, or stimulants such as fortified caffeine, guarana, glucuronolactone, ginseng or taurine. Candy: products marketed or sold as candy, plus non-bakery items coated in chocolate, yogurt or candy coating. Protein, granola and cereal bars and baking ingredients are allowed."
+     },
+     "restricted_examples": [
+      "65 mg+ caffeine per 8 oz, or taurine, guarana, ginseng"
+     ],
+     "allowed_examples": []
+    },
+    {
+     "id": "ND-candy",
+     "state": "ND",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "nd_candy",
+     "effective": "2026-11-01",
+     "effective_exact": false,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "ND HHS SNAP Healthy Choice Waiver page",
+      "url": "https://www.hhs.nd.gov/snap-healthy-choice-waiver",
+      "excerpt": "Sweetened drinks: five grams or more of added sugar or any amount of artificial sweetener and/or less than 50% juice, including drink mixes. Energy drinks, shots or mixes: 65 mg or more caffeine per 8 oz, or stimulants such as fortified caffeine, guarana, glucuronolactone, ginseng or taurine. Candy: products marketed or sold as candy, plus non-bakery items coated in chocolate, yogurt or candy coating. Protein, granola and cereal bars and baking ingredients are allowed."
+     },
+     "restricted_examples": [
+      "Anything sold as candy, including Kit Kat and Twix",
+      "Chocolate- or yogurt-covered snacks"
+     ],
+     "allowed_examples": [
+      "Protein, granola and cereal bars",
+      "Baking ingredients (chocolate chips, honey)"
+     ]
+    }
+   ]
+  },
+  "NE": {
+   "name": "Nebraska",
+   "rules": [
+    {
+     "id": "NE-soda-2026",
+     "state": "NE",
+     "category": "soft_drink",
+     "title": "Soda (first waiver)",
+     "definition": "ne_soda",
+     "effective": "2026-01-01",
+     "effective_exact": false,
+     "vacated": "2026-06-22",
+     "verification": "transcribed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "Nebraska DHHS SNAP page",
+      "url": "https://dhhs.ne.gov/Pages/SNAP.aspx",
+      "excerpt": "On June 22, 2026, a federal court in D.C. ordered the approval of Nebraska's food restriction waivers vacated; DHHS is working to remove the soda and energy drink restrictions."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    },
+    {
+     "id": "NE-energy-2026",
+     "state": "NE",
+     "category": "energy_drink",
+     "title": "Energy drinks (first waiver)",
+     "definition": "ne_energy",
+     "effective": "2026-01-01",
+     "effective_exact": false,
+     "vacated": "2026-06-22",
+     "verification": "transcribed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "Nebraska DHHS SNAP page",
+      "url": "https://dhhs.ne.gov/Pages/SNAP.aspx",
+      "excerpt": "On June 22, 2026, a federal court in D.C. ordered the approval of Nebraska's food restriction waivers vacated; DHHS is working to remove the soda and energy drink restrictions."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    },
+    {
+     "id": "NE-soda",
+     "state": "NE",
+     "category": "soft_drink",
+     "title": "Soda and soft drinks",
+     "definition": "ne_soda",
+     "effective": "2026-12-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "The Nebraska DHHS page said the new waiver was pending USDA approval (checked Nov 27, 2026); the FNS waiver table (updated Nov 12, 2026) already lists Nebraska among approved waivers.",
+     "citation": {
+      "title": "Nebraska DHHS Healthy Choices Waiver page",
+      "url": "https://dhhs.ne.gov/Pages/Healthy-Choices-Waiver.aspx",
+      "excerpt": "Soda: 'any carbonated non-alcoholic beverage that contains water, a sweetening agent'. Energy drinks: carbonated or non-carbonated beverages with a stimulant (caffeine, guarana, glucuronolactone, taurine) formulated to enhance energy. Candy: a preparation of sugar, honey, or other sweeteners combined with chocolate, fruits, nuts or other ingredients, typically eaten by itself. Excluded: sports drinks, medically necessary nutritional products, milk and substitutes, mineral water, meal substitutes, baking ingredients, protein/granola/cereal bars, toaster pastries, ice cream, cookies, cakes and bakery items. The page says the new waiver is pending USDA approval."
+     },
+     "restricted_examples": [
+      "Carbonated drinks with sugar or sweetener (regular and diet soda)"
+     ],
+     "allowed_examples": [
+      "Non-carbonated drinks (sweet tea, Pedialyte)",
+      "Sports drinks",
+      "Milk, mineral water"
+     ]
+    },
+    {
+     "id": "NE-energy",
+     "state": "NE",
+     "category": "energy_drink",
+     "title": "Energy drinks",
+     "definition": "ne_energy",
+     "effective": "2026-12-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "The state page said approval was pending; the FNS waiver table lists Nebraska as approved.",
+     "citation": {
+      "title": "Nebraska DHHS Healthy Choices Waiver page",
+      "url": "https://dhhs.ne.gov/Pages/Healthy-Choices-Waiver.aspx",
+      "excerpt": "Soda: 'any carbonated non-alcoholic beverage that contains water, a sweetening agent'. Energy drinks: carbonated or non-carbonated beverages with a stimulant (caffeine, guarana, glucuronolactone, taurine) formulated to enhance energy. Candy: a preparation of sugar, honey, or other sweeteners combined with chocolate, fruits, nuts or other ingredients, typically eaten by itself. Excluded: sports drinks, medically necessary nutritional products, milk and substitutes, mineral water, meal substitutes, baking ingredients, protein/granola/cereal bars, toaster pastries, ice cream, cookies, cakes and bakery items. The page says the new waiver is pending USDA approval."
+     },
+     "restricted_examples": [
+      "Energy drinks with caffeine, taurine, guarana"
+     ],
+     "allowed_examples": []
+    },
+    {
+     "id": "NE-candy",
+     "state": "NE",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "ne_candy",
+     "effective": "2027-03-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "The state page said approval was pending; the FNS waiver table lists Nebraska as approved. No flour exception: Kit Kat and Twix count as candy.",
+     "citation": {
+      "title": "Nebraska DHHS Healthy Choices Waiver page",
+      "url": "https://dhhs.ne.gov/Pages/Healthy-Choices-Waiver.aspx",
+      "excerpt": "Soda: 'any carbonated non-alcoholic beverage that contains water, a sweetening agent'. Energy drinks: carbonated or non-carbonated beverages with a stimulant (caffeine, guarana, glucuronolactone, taurine) formulated to enhance energy. Candy: a preparation of sugar, honey, or other sweeteners combined with chocolate, fruits, nuts or other ingredients, typically eaten by itself. Excluded: sports drinks, medically necessary nutritional products, milk and substitutes, mineral water, meal substitutes, baking ingredients, protein/granola/cereal bars, toaster pastries, ice cream, cookies, cakes and bakery items. The page says the new waiver is pending USDA approval."
+     },
+     "restricted_examples": [
+      "Candy bars (including Kit Kat, Twix), gummies, gum"
+     ],
+     "allowed_examples": [
+      "Baking ingredients, plain marshmallows",
+      "Protein/granola/cereal bars",
+      "Cookies, cakes, ice cream, toaster pastries"
+     ]
+    }
+   ]
+  },
+  "NV": {
+   "name": "Nevada",
+   "rules": [
+    {
+     "id": "NV-watchlist",
+     "state": "NV",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2028-02-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Feb 1, 2028 (candy and sugar-sweetened beverages).",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "OH": {
+   "name": "Ohio",
+   "rules": [
+    {
+     "id": "OH-watchlist",
+     "state": "OH",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2027-04-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Apr 1, 2027.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "rules": [
+    {
+     "id": "OK-soft-drink",
+     "state": "OK",
+     "category": "soft_drink",
+     "title": "Soft drinks",
+     "definition": "ok_soft_drink",
+     "effective": "2026-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "OKDHS Healthy Food Waiver page",
+      "url": "https://oklahoma.gov/okdhs/ebt/healthyfoodwaiver.html",
+      "excerpt": "Candy: items marketed or sold as candy (chocolate bars, hard candies, gummies, caramels, taffy, licorice, mints, chewing gum); cookies, cakes, muffins, chocolate chips and cocoa powder are not candy. Soft drinks: sweetened beverages including soda, energy drinks, sweetened tea and lemonade and flavored sweetened water; milk, milk substitutes, plain water, 100% juice, coffee and drinks prepared at home are not soft drinks."
+     },
+     "restricted_examples": [
+      "Soda, energy drinks, sweet tea, lemonade, flavored sweetened water"
+     ],
+     "allowed_examples": [
+      "Milk and substitutes",
+      "Plain water",
+      "100% juice",
+      "Coffee"
+     ]
+    },
+    {
+     "id": "OK-candy",
+     "state": "OK",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "ok_candy",
+     "effective": "2026-02-15",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "OKDHS Healthy Food Waiver page",
+      "url": "https://oklahoma.gov/okdhs/ebt/healthyfoodwaiver.html",
+      "excerpt": "Candy: items marketed or sold as candy (chocolate bars, hard candies, gummies, caramels, taffy, licorice, mints, chewing gum); cookies, cakes, muffins, chocolate chips and cocoa powder are not candy. Soft drinks: sweetened beverages including soda, energy drinks, sweetened tea and lemonade and flavored sweetened water; milk, milk substitutes, plain water, 100% juice, coffee and drinks prepared at home are not soft drinks."
+     },
+     "restricted_examples": [
+      "Anything sold as candy, including gum and mints"
+     ],
+     "allowed_examples": [
+      "Cookies, cakes, muffins",
+      "Chocolate chips, cocoa powder"
+     ]
+    }
+   ]
+  },
+  "SC": {
+   "name": "South Carolina",
+   "rules": [
+    {
+     "id": "SC-watchlist",
+     "state": "SC",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "FNS target implementation date Nov 1, 2026 (candy, energy drinks, soft drinks and sweetened beverages); South Carolina's definitions are not transcribed yet.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "TN": {
+   "name": "Tennessee",
+   "rules": [
+    {
+     "id": "TN-watchlist",
+     "state": "TN",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": null,
+     "effective_exact": true,
+     "vacated": "2026-06-22",
+     "verification": "untranscribed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  },
+  "TX": {
+   "name": "Texas",
+   "rules": [
+    {
+     "id": "TX-sweetened-drink",
+     "state": "TX",
+     "category": "soft_drink",
+     "title": "Sweetened drinks",
+     "definition": "tx_sweetened_drink",
+     "effective": "2026-04-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Texas HHS SNAP purchase restrictions (Senate Bill 379, 89th Legislature)",
+      "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits/snap-purchase-restrictions",
+      "excerpt": "Sweetened drinks: nonalcoholic beverages made with water containing 5 grams or more of added sugar or any amount of artificial sweetener. Allowed: milk and milk substitutes, more than 50% juice, natural sweeteners (stevia, monk fruit) under 5 g added sugar, medical-grade electrolyte drinks not labeled as sports drinks. Candy: candy bars, gum, taffy, and nuts, raisins or fruit that are candied, crystallized, glazed or coated."
+     },
+     "restricted_examples": [
+      "Drinks with 5 g+ added sugar",
+      "Any drink with artificial sweetener (diet soda)"
+     ],
+     "allowed_examples": [
+      "Milk and substitutes",
+      "Over 50% juice",
+      "Stevia/monk fruit drinks under 5 g added sugar",
+      "Medical electrolyte drinks not labeled sports drinks"
+     ]
+    },
+    {
+     "id": "TX-candy",
+     "state": "TX",
+     "category": "candy",
+     "title": "Candy",
+     "definition": "tx_candy",
+     "effective": "2026-04-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "Texas guidance doesn't address the flour exception, so flour-containing candy is flagged.",
+     "citation": {
+      "title": "Texas HHS SNAP purchase restrictions (Senate Bill 379, 89th Legislature)",
+      "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits/snap-purchase-restrictions",
+      "excerpt": "Sweetened drinks: nonalcoholic beverages made with water containing 5 grams or more of added sugar or any amount of artificial sweetener. Allowed: milk and milk substitutes, more than 50% juice, natural sweeteners (stevia, monk fruit) under 5 g added sugar, medical-grade electrolyte drinks not labeled as sports drinks. Candy: candy bars, gum, taffy, and nuts, raisins or fruit that are candied, crystallized, glazed or coated."
+     },
+     "restricted_examples": [
+      "Candy bars, gum, taffy",
+      "Candied or chocolate/yogurt-coated nuts and fruit"
+     ],
+     "allowed_examples": [
+      "Granola bars",
+      "Popcorn and chips"
+     ]
+    }
+   ]
+  },
+  "UT": {
+   "name": "Utah",
+   "rules": [
+    {
+     "id": "UT-soft-drink",
+     "state": "UT",
+     "category": "soft_drink",
+     "title": "Soft drinks",
+     "definition": "sst_soft_drink",
+     "effective": "2026-01-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "assumed",
+     "note": "FNS target implementation date Jan 1, 2026; Utah's own definition is not transcribed.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Regular and diet soda",
+      "Sweetened tea, lemonade, sports drinks, energy drinks",
+      "Juice drinks that are half juice or less"
+     ],
+     "allowed_examples": [
+      "Milk and milk substitutes, chocolate milk",
+      "Drinks over 50% juice, 100% juice",
+      "Plain or unsweetened sparkling water"
+     ]
+    }
+   ]
+  },
+  "VA": {
+   "name": "Virginia",
+   "rules": [
+    {
+     "id": "VA-carbonated",
+     "state": "VA",
+     "category": "soft_drink",
+     "title": "Sweetened carbonated drinks",
+     "definition": "va_carbonated_sweet",
+     "effective": "2026-11-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "transcribed",
+     "note": "",
+     "citation": {
+      "title": "Virginia DSS SNAP Healthy page",
+      "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/snap-healthy/",
+      "excerpt": "Carbonated sweetened drinks: any beverage made with carbonated water and flavored or sweetened with added sugar or artificial sweeteners (soda, diet and zero-sugar soda, carbonated energy drinks). Still allowed: milk and milk alternatives, juice, iced tea and coffee, lemonade, non-carbonated energy drinks, unsweetened seltzer, kombucha, infant formula, nutritional shakes, sports drinks."
+     },
+     "restricted_examples": [
+      "Soda, diet and zero-sugar soda",
+      "Carbonated energy drinks"
+     ],
+     "allowed_examples": [
+      "Iced tea, lemonade, juice, sports drinks",
+      "Non-carbonated energy drinks",
+      "Unsweetened seltzer, kombucha",
+      "Candy (no candy rule)"
+     ]
+    }
+   ]
+  },
+  "WV": {
+   "name": "West Virginia",
+   "rules": [
+    {
+     "id": "WV-soft-drink",
+     "state": "WV",
+     "category": "soft_drink",
+     "title": "Soda",
+     "definition": "sst_soft_drink",
+     "effective": null,
+     "effective_exact": true,
+     "vacated": "2026-06-22",
+     "verification": "assumed",
+     "note": "On June 22, 2026 the U.S. District Court for D.C. (Aragon et al. v. Rollins et al., 1:26-cv-00861) vacated USDA's approval of this waiver; FNS lists it as vacated.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [],
+     "allowed_examples": []
+    }
+   ]
+  },
+  "WY": {
+   "name": "Wyoming",
+   "rules": [
+    {
+     "id": "WY-watchlist",
+     "state": "WY",
+     "category": "watchlist",
+     "title": "Sweets and drinks (definitions not transcribed)",
+     "definition": "watchlist",
+     "effective": "2027-02-01",
+     "effective_exact": true,
+     "vacated": null,
+     "verification": "untranscribed",
+     "note": "Scheduled to start Feb 1, 2027.",
+     "citation": {
+      "title": "USDA FNS SNAP Food Restriction Waivers (state summary table, updated Nov 12, 2026)",
+      "url": "https://www.fns.usda.gov/snap/waivers/foodrestriction",
+      "excerpt": "One line per state: target implementation date and restricted categories; no product-level guidance."
+     },
+     "restricted_examples": [
+      "Possibly candy, sweetened drinks, energy drinks or desserts: check state guidance"
+     ],
+     "allowed_examples": [
+      "Staple foods (bread, milk, meat, produce, plain water)"
+     ]
+    }
+   ]
+  }
+ },
+ "state_names": {
+  "AL": "Alabama",
+  "AK": "Alaska",
+  "AZ": "Arizona",
+  "AR": "Arkansas",
+  "CA": "California",
+  "CO": "Colorado",
+  "CT": "Connecticut",
+  "DE": "Delaware",
+  "DC": "District of Columbia",
+  "FL": "Florida",
+  "GA": "Georgia",
+  "HI": "Hawaii",
+  "ID": "Idaho",
+  "IL": "Illinois",
+  "IN": "Indiana",
+  "IA": "Iowa",
+  "KS": "Kansas",
+  "KY": "Kentucky",
+  "LA": "Louisiana",
+  "ME": "Maine",
+  "MD": "Maryland",
+  "MA": "Massachusetts",
+  "MI": "Michigan",
+  "MN": "Minnesota",
+  "MS": "Mississippi",
+  "MO": "Missouri",
+  "MT": "Montana",
+  "NE": "Nebraska",
+  "NV": "Nevada",
+  "NH": "New Hampshire",
+  "NJ": "New Jersey",
+  "NM": "New Mexico",
+  "NY": "New York",
+  "NC": "North Carolina",
+  "ND": "North Dakota",
+  "OH": "Ohio",
+  "OK": "Oklahoma",
+  "OR": "Oregon",
+  "PA": "Pennsylvania",
+  "RI": "Rhode Island",
+  "SC": "South Carolina",
+  "SD": "South Dakota",
+  "TN": "Tennessee",
+  "TX": "Texas",
+  "UT": "Utah",
+  "VT": "Vermont",
+  "VA": "Virginia",
+  "WA": "Washington",
+  "WV": "West Virginia",
+  "WI": "Wisconsin",
+  "WY": "Wyoming",
+  "GU": "Guam",
+  "VI": "U.S. Virgin Islands"
+ }
+}

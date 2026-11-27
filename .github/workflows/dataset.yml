@@ -1,0 +1,82 @@
+name: Build dataset from Open Food Facts
+
+# Streams the Open Food Facts CSV export (about 1.5 GB compressed), keeps US products,
+# evaluates every active and upcoming state, and publishes the tables as release assets.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Stop after N US products (blank = all)"
+        required: false
+  schedule:
+    - cron: "17 6 * * 1" # weekly, Monday 06:17 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ".[parquet]"
+      - name: Build
+        env:
+          LIMIT: ${{ github.event.inputs.limit }}
+        run: |
+          LIMIT_ARG=""
+          if [[ "$LIMIT" =~ ^[0-9]+$ ]]; then LIMIT_ARG="--limit $LIMIT"; fi
+          # A dropped download stops the build with an error (no partial dataset) unless --limit is set.
+          snap-rules build https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz \
+            --out dist --web dist/web --parquet --stamp --gzip $LIMIT_ARG
+      - name: Check the build is complete
+        env:
+          LIMIT: ${{ github.event.inputs.limit }}
+          MIN_PRODUCTS: "100000"
+        run: |
+          python - <<'PY'
+          import json, os, re, sys
+          s = json.load(open("dist/summary.json"))
+          limited = bool(re.fullmatch(r"[0-9]+", os.environ.get("LIMIT") or ""))
+          print(f"products: {s['products']:,}  rows scanned: {s['rows_scanned']:,}  truncated: {s['truncated']}")
+          if s["truncated"]:
+              sys.exit("The Open Food Facts export ended early; not publishing a partial dataset.")
+          if not limited and s["products"] < int(os.environ["MIN_PRODUCTS"]):
+              sys.exit(f"Only {s['products']:,} US products; a full build should have far more. Not publishing.")
+          PY
+          du -sh dist/web
+      - name: Package assets
+        run: |
+          cd dist
+          tar -czf web-data.tar.gz -C web .
+          tar -cf eligibility-by-state.tar by-state
+          ls -la
+      # A test run with a limit is partial by design: keep it as a workflow artifact, never as a release
+      # (the Pages workflow deploys the latest release to the public lookup page).
+      - name: Keep test build as an artifact
+        if: ${{ github.event.inputs.limit != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dataset-test-build
+          path: |
+            dist/eligibility.csv.gz
+            dist/eligibility.parquet
+            dist/eligibility-by-state.tar
+            dist/products.csv.gz
+            dist/summary.json
+            dist/web-data.tar.gz
+      - name: Publish release
+        if: ${{ github.event.inputs.limit == '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="data-$(date -u +%Y-%m-%d)"
+          ASSETS="dist/eligibility.csv.gz dist/eligibility.parquet dist/eligibility-by-state.tar dist/products.csv.gz dist/summary.json dist/web-data.tar.gz"
+          gh release create "$TAG" $ASSETS \
+            --title "Dataset $TAG" \
+            --notes "Per-state SNAP eligibility built from the Open Food Facts export on $(date -u +%Y-%m-%d). Product data: Open Food Facts contributors, ODbL 1.0. Not an official USDA or state determination." \
+            || gh release upload "$TAG" $ASSETS --clobber

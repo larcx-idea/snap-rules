@@ -1,0 +1,2313 @@
+{
+"0010700556868": {
+"b": "Jolly Rancher",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candies), sweetened (corn syrup, sugar) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Jolly Rancher Hard candy",
+"q": "14 oz"
+},
+"0012000000133": {
+"b": "Pepsi",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup, sugar) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup, sugar). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 27 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (41 g added sugar per serving)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (high fructose corn syrup, sugar)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup, sugar)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (high fructose corn syrup, sugar)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Pepsi",
+"q": "12 fl oz (355 ml)"
+},
+"0012000000850": {
+"b": "Mountain Dew",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"?",
+"The product data says about 9 g sugar per 8 fl oz, but high fructose corn syrup is one of the first two ingredients, which usually means well over Montana's 10 g line. Product sugar figures for sodas are often wrong, so check the Nutrition Facts panel."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"?",
+"Has added sugar (high fructose corn syrup) but the amount per serving is not stated.",
+1
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (high fructose corn syrup)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (high fructose corn syrup)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Mountain Dew",
+"q": "12 FL OZ (355 mL)"
+},
+"0012000004520": {
+"b": "Starbucks",
+"f": {
+"energy_generic": [
+"N",
+"Coffee or tea drink, not an energy drink."
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ok_soft_drink,sst_soft_drink,tx_sweetened_drink": [
+"N",
+"Contains milk or a milk substitute (\"milk\")."
+],
+"mt_energy": [
+"N",
+"Coffee and tea drinks are excluded from Montana's energy-drink category."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened milk drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Starbucks frappuccino mocha coffee drink"
+},
+"0012000171277": {
+"b": "bubly",
+"f": {
+"id_soda,in_sugary_drink,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"mt_high_sugar_beverage": [
+"N",
+"No sugar or other sweetener added in the ingredients."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Carbonated but unsweetened (sparkling or mineral water)."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"va_carbonated_sweet": [
+"N",
+"Unsweetened seltzer or sparkling water."
+]
+},
+"n": "bubly sparkling water grapefruit",
+"q": "12 fl oz"
+},
+"0012993441111": {
+"b": "LaCroix",
+"f": {
+"id_soda,in_sugary_drink,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"mt_high_sugar_beverage": [
+"N",
+"No sugar or other sweetener added in the ingredients."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Carbonated but unsweetened (sparkling or mineral water)."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"va_carbonated_sweet": [
+"N",
+"Unsweetened seltzer or sparkling water."
+]
+},
+"n": "LaCroix LimonCello Sparkling Water",
+"q": "12 fl oz"
+},
+"0016000275263": {
+"b": "General Mills",
+"f": {},
+"n": "Cheerios",
+"q": "8.9 oz"
+},
+"0016000289291": {
+"b": "Nature Valley",
+"f": {
+"id_candy": [
+"N",
+"Contains flour (\"rice flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"in_candy": [
+"?",
+"Contains flour (\"rice flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy": [
+"N",
+"Granola, protein and meal-replacement bars are excluded."
+],
+"nd_candy,ne_candy,tx_candy": [
+"N",
+"Protein, granola and cereal bars are excluded (cereal bars)."
+],
+"ok_candy": [
+"N",
+"Sold as a bar (cereal bars), not as candy.",
+1
+],
+"sst_candy": [
+"N",
+"Contains flour (\"rice flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Nature Valley Crunchy Roasted Almond Granola Bar",
+"q": "1.49 oz"
+},
+"0018200001154": {
+"b": "Budweiser",
+"f": {
+"dessert_undefined": [
+"?",
+"No category data to tell whether this is a dessert."
+],
+"energy_generic,id_soda,in_sugary_drink,mt_energy,mt_high_sugar_beverage,nd_energy,nd_sweetened_drink,ne_energy,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Alcoholic drink; the federal alcohol rule covers it."
+],
+"federal_alcohol": [
+"Y",
+"Alcoholic beverage (name says \"bud light\"). Alcohol is never SNAP-eligible."
+],
+"id_candy,in_candy,sst_candy": [
+"?",
+"No category or ingredient data, so we can't tell whether this is candy."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"?",
+"No category data to tell whether this is sold as candy."
+],
+"mt_prepared_dessert": [
+"?",
+"No category data to tell whether this is a packaged dessert."
+],
+"watchlist": [
+"?",
+"May be covered (possible candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Bud Light",
+"q": "16 fl. oz. (1 pt.)"
+},
+"0024300041013": {
+"b": "Little Debbie",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (biscuits), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"Y",
+"Packaged sweet food ready to eat (biscuits)."
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Little Debbie Oatmeal Creme Pies",
+"q": "450g"
+},
+"0024300041020": {
+"b": "Little Debbie",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (biscuits and cakes), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"Y",
+"Packaged sweet food ready to eat (biscuits and cakes)."
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Honey Buns",
+"q": "50 g"
+},
+"0025293001336": {
+"b": "Silk, Wwf Operating Company",
+"f": {
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ok_soft_drink,sst_soft_drink,tx_sweetened_drink": [
+"N",
+"Contains milk or a milk substitute (\"almondmilk\")."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened milk drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Almond Milk, Dark Chocolate"
+},
+"0027000419823": {
+"b": "Snack Pack",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (desserts), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"Y",
+"Packaged sweet food ready to eat (desserts)."
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "SNACK PACK Chocolate Pudding, 33 OZ"
+},
+"0028000246303": {
+"b": "Nesquik",
+"f": {},
+"n": "Nesquik chocolate milk 14 oz",
+"q": "14 oz"
+},
+"0028400323826": {
+"b": "Lay's",
+"f": {},
+"n": "Lay's Classic potato chips",
+"q": "2.5/8 oz"
+},
+"0028400516464": {
+"b": "Doritos, Build Bold Doritos Nacho Cheese",
+"f": {},
+"n": "Nacho Cheese Flavored Doritos",
+"q": "9.25oz (262.2 g)"
+},
+"0031200200266": {
+"b": "Ocean Spray, Ocean Spray Cranberries  Inc.",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (beet sugar) with no milk; water is listed before the juice, so juice is under half."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (beet sugar). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 28 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"?",
+"Has added sugar (beet sugar) but the amount per serving is not stated.",
+1
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (beet sugar)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Ocean spray, cranberry juice cocktail, original"
+},
+"0031604010799": {
+"b": "",
+"f": {
+"dessert_undefined,mt_prepared_dessert": [
+"N",
+"Not a packaged dessert, estimated because the product has no category tags: flour and sweeteners don't lead the ingredients."
+],
+"energy_generic,mt_energy,nd_energy,ne_energy": [
+"N",
+"Not an energy drink, estimated because the product has no category tags: the first ingredient, \"vitamin b12 500 mcg\", is not a liquid."
+],
+"federal_supplement": [
+"Y",
+"Vitamin or supplement (name says \"vitamin b12 500 mcg\"). Items with a Supplement Facts label are not SNAP-eligible."
+],
+"id_candy,in_candy,mt_candy,nd_candy,ne_candy,ok_candy,sst_candy,tx_candy": [
+"N",
+"Not sold as candy, estimated because the product has no category tags: no sweetener or chocolate leads the ingredients."
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Not a drink, estimated because the product has no category tags: the first ingredient, \"vitamin b12 500 mcg\", is not a liquid."
+],
+"watchlist": [
+"N",
+"Not candy, a sweetened drink, an energy drink or a dessert, estimated because the product has no category tags."
+]
+},
+"n": "Nature Made Vitamin B12 500 mcg"
+},
+"0034000001217": {
+"b": "Hershey's",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: chocolate candies), sweetened (sugar) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: chocolate candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Hershey's Kisses",
+"q": "43g"
+},
+"0034000002290": {
+"b": "Kit Kat",
+"f": {
+"id_candy": [
+"N",
+"Contains flour (\"wheat flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"in_candy": [
+"?",
+"Contains flour (\"wheat flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars)."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"wheat flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"tx_candy": [
+"?",
+"Sold as candy (category: candy chocolate bars) but contains flour (\"wheat flour\"). Texas's guidance lists candy bars without saying whether the multistate flour exception applies.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Kit Kat King Size",
+"q": "3oz"
+},
+"0034000002405": {
+"b": "Hershey's",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: chocolate candies), sweetened (sugar) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: chocolate candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Hershey Milk Chocolate Candy Bar",
+"q": "1.55 oz"
+},
+"0034000002467": {
+"b": "Kit Kat",
+"f": {
+"id_candy": [
+"N",
+"Contains flour (\"wheat flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"in_candy": [
+"?",
+"Contains flour (\"wheat flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars)."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"wheat flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"tx_candy": [
+"?",
+"Sold as candy (category: candy chocolate bars) but contains flour (\"wheat flour\"). Texas's guidance lists candy bars without saying whether the multistate flour exception applies.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Kit Kat",
+"q": "1.5 OZ"
+},
+"0034000004409": {
+"b": "Reese's",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: bonbons), sweetened (sugar, dextrose) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: bonbons)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Reese's 2 Peanut Butter Cups",
+"q": "2 pieces, 1.5 oz (42 g)"
+},
+"0034000560028": {
+"b": "The Hershey Company",
+"f": {
+"dessert_undefined": [
+"?",
+"No category data to tell whether this is a dessert."
+],
+"energy_generic,mt_energy,nd_energy,ne_energy": [
+"N",
+"Not an energy drink, estimated because the product has no category tags: the first ingredient, \"corn syrup\", is not a liquid."
+],
+"id_candy": [
+"N",
+"Contains flour (\"wheat flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Not a drink, estimated because the product has no category tags: the first ingredient, \"corn syrup\", is not a liquid."
+],
+"in_candy": [
+"?",
+"Contains flour (\"wheat flour\") and we don't know how it is sold.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"?",
+"No category data to tell whether this is sold as candy."
+],
+"mt_prepared_dessert": [
+"?",
+"No category data to tell whether this is a packaged dessert."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"wheat flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (possible candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Twizzlers",
+"q": "16 oz"
+},
+"0038000222719": {
+"b": "Pop-Tarts",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (biscuits), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"?",
+"Toaster pastry: Montana covers desserts eaten without further preparation, and these are often toasted.",
+1
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Frosted Strawberry Pop-Tarts",
+"q": "13.5oz"
+},
+"0040000000518": {
+"b": "Starburst",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candies), sweetened (sugar, syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Starburst Original",
+"q": "58.7g"
+},
+"0040000004011": {
+"b": "Milky Way",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars), sweetened (sugar, corn syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Milky Way",
+"q": "3.63oz, 102.9g"
+},
+"0040000004356": {
+"b": "Twix",
+"f": {
+"id_candy": [
+"N",
+"Contains flour (\"wheat flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"in_candy": [
+"?",
+"Contains flour (\"wheat flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy": [
+"Y",
+"Sold as candy (category: chocolate candies)."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"wheat flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"tx_candy": [
+"?",
+"Sold as candy (category: chocolate candies) but contains flour (\"wheat flour\"). Texas's guidance lists candy bars without saying whether the multistate flour exception applies.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Twix",
+"q": "1.79oz"
+},
+"0040000140924": {
+"b": "Skittles",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candies), sweetened (syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Skittles Original Candy",
+"q": "7.20 oz (204.1 g)"
+},
+"0040000422082": {
+"b": "Mars",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars), sweetened (sugar, corn syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "3 Musketeers",
+"q": "1.92oz"
+},
+"0040000424314": {
+"b": "Snickers",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars), sweetened (sugar, corn syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candy chocolate bars)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Snickers",
+"q": "1.86oz"
+},
+"0040000533214": {
+"b": "M&M's",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: bonbons), sweetened (sugar, corn syrup) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: bonbons)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "peanut m&m's chocolate candies"
+},
+"0040000580331": {
+"b": "M&M's",
+"f": {
+"energy_generic,mt_energy,nd_energy,ne_energy": [
+"N",
+"Not an energy drink, estimated because the product has no category tags: the first ingredient, \"milk chocolate\", is not a liquid."
+],
+"id_candy": [
+"N",
+"Contains flour (\"wheat flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Not a drink, estimated because the product has no category tags: the first ingredient, \"milk chocolate\", is not a liquid."
+],
+"in_candy": [
+"?",
+"Contains flour (\"wheat flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy": [
+"Y",
+"Sold as candy (name says \"m&m's\")."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"wheat flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"tx_candy": [
+"?",
+"Sold as candy (name says \"m&m's\") but contains flour (\"wheat flour\"). Texas's guidance lists candy bars without saying whether the multistate flour exception applies.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "pretzel m&m's chocolate candies"
+},
+"0043000005743": {
+"b": "Kool-Aid",
+"f": {
+"dessert_undefined,mt_prepared_dessert": [
+"N",
+"Not a packaged dessert, estimated because the product has no category tags: flour and sweeteners don't lead the ingredients."
+],
+"energy_generic,mt_energy,nd_energy,ne_energy": [
+"N",
+"No caffeine or other stimulant in the ingredients."
+],
+"id_candy,in_candy,mt_candy,nd_candy,ne_candy,ok_candy,sst_candy,tx_candy": [
+"N",
+"Not sold as candy, estimated because the product has no category tags: no sweetener or chocolate leads the ingredients."
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"?",
+"Can't tell whether this is a drink (first ingredient is a liquid but there is no category)."
+],
+"watchlist": [
+"?",
+"Not enough product data; the state's definitions are not transcribed here yet."
+]
+},
+"n": "Kool-Aid Liquid"
+},
+"0044000060237": {
+"b": "Oreo",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (biscuits and cakes), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"Y",
+"Packaged sweet food ready to eat (biscuits and cakes)."
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "OREO",
+"q": "18.12 oz"
+},
+"0048500202753": {
+"b": "Tropicana",
+"f": {
+"id_soda,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"in_sugary_drink": [
+"N",
+"Sweetened only by fruit or vegetable juice, which Indiana excludes."
+],
+"mt_high_sugar_beverage": [
+"N",
+"No sugar or other sweetener added in the ingredients."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+]
+},
+"n": "Pure Premium Orange Juice Homestyle Some Pulp",
+"q": "52 fl oz"
+},
+"0049000006346": {
+"b": "Coca-Cola",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 26 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (39 g added sugar per serving)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (high fructose corn syrup)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (high fructose corn syrup)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Coke Original Taste",
+"q": "100.00 g"
+},
+"0049000006582": {
+"b": "Coca-Cola",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (aspartame) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (aspartame). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (aspartame); Montana excludes artificially sweetened drinks."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (aspartame); any amount counts."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (aspartame)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (aspartame)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with aspartame (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Diet Coke",
+"q": "355 ml"
+},
+"0049000007640": {
+"b": "Sprite",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 25 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (63 g sugar per serving, all of it added)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (high fructose corn syrup)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (high fructose corn syrup)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Sprite Lemon-Lime",
+"q": "20oz"
+},
+"0049000028911": {
+"b": "Coca-Cola",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (aspartame) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (aspartame). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (aspartame); Montana excludes artificially sweetened drinks."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (aspartame); any amount counts."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (aspartame)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (aspartame)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with aspartame (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Diet Coke Soft Drink",
+"q": "144 fl oz"
+},
+"0049000042566": {
+"b": "Coca-Cola",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (aspartame, acesulfame potassium) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (aspartame, acesulfame potassium). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (aspartame, acesulfame potassium); Montana excludes artificially sweetened drinks."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (aspartame); any amount counts."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (aspartame, acesulfame potassium)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (aspartame, acesulfame potassium)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with aspartame, acesulfame potassium (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Coca-Cola Zero Sugar",
+"q": "355 ml"
+},
+"0050200008801": {
+"b": "Sunny D",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup, sucralose) with no milk; \"high fructose corn syrup\" is listed before the juice, so juice is a minor ingredient."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup, sucralose). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 14 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup, sucralose)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Sunny D Tangy Original",
+"q": "8 oz"
+},
+"0051000271297": {
+"b": "",
+"f": {},
+"n": "Campbell's chunky soup chicken noodle"
+},
+"0052000043587": {
+"b": "Gatorade",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucralose, acesulfame potassium) with no milk; Open Food Facts estimates about 0% fruit.",
+1
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucralose, acesulfame potassium). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (sucralose, acesulfame potassium); Montana excludes artificially sweetened drinks."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucralose, acesulfame potassium)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Gatorade Zero Sugar Thirst Quencher"
+},
+"0052000135176": {
+"b": "Gatorade",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sugar, dextrose) with no milk.",
+1
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sugar, dextrose). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 14 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (21 g sugar per serving, all of it added)."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sugar, dextrose)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Gatorade Thirst Quencher",
+"q": "28oz"
+},
+"0070074407050": {
+"b": "Ensure",
+"f": {
+"id_soda,in_sugary_drink,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Meal-replacement beverage; excluded."
+],
+"nd_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"tx_sweetened_drink": [
+"N",
+"Nutritional or meal-replacement drink.",
+1
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+]
+},
+"n": "Ensure Original nutrition shake",
+"q": "8oz"
+},
+"0070074676081": {
+"b": "Abbott",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (dextrose, sucralose) with no milk.",
+1
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (dextrose, sucralose). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Medical-grade electrolyte replacement beverage; excluded."
+],
+"nd_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (dextrose, sucralose)."
+],
+"tx_sweetened_drink": [
+"N",
+"Medical-grade electrolyte drink not labeled as a sports drink (name says \"pedialyte\"); excluded."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Pedialyte (Grape) - Advance Rehydration"
+},
+"0070462098358": {
+"b": "Mondelez",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candies), sweetened (sugar, invert sugar) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Sour Patch Kids",
+"q": "99g"
+},
+"0070847037965": {
+"b": "Monster",
+"f": {
+"energy_generic": [
+"Y",
+"Sold as an energy drink (energy drinks).",
+1
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucralose, acesulfame potassium) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucralose, acesulfame potassium). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"?",
+"Contains taurine, panax, ginseng, but caffeine content is not stated (Montana's line is over 6 mg per fl oz or 140 mg per container)."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (sucralose, acesulfame potassium); Montana excludes artificially sweetened drinks."
+],
+"nd_energy": [
+"Y",
+"Contains a listed stimulant (taurine, panax, ginseng)."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_energy": [
+"Y",
+"Energy drink with stimulants, formulated for energy (energy drinks)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (sucralose, acesulfame potassium)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucralose, acesulfame potassium)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with sucralose, acesulfame potassium (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (energy drink / sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Monster energy zero ultra",
+"q": "473 ml"
+},
+"0070847811169": {
+"b": "Monster",
+"f": {
+"energy_generic": [
+"Y",
+"Sold as an energy drink (energy drinks).",
+1
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sugar, glucose) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sugar, glucose). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"Y",
+"About 10.0 mg caffeine per fl oz plus taurine, panax, ginseng, glucuronolactone, guarana."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 27 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_energy": [
+"Y",
+"Contains a listed stimulant (taurine, panax, ginseng, glucuronolactone, guarana)."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_energy": [
+"Y",
+"Energy drink with stimulants, formulated for energy (energy drinks)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (sugar, glucose)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sugar, glucose)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with sugar, glucose (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (energy drink / sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Monster Energy",
+"q": "16 oz"
+},
+"0072350020502": {
+"b": "",
+"f": {
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ok_soft_drink,sst_soft_drink,tx_sweetened_drink": [
+"N",
+"Contains milk or a milk substitute (\"whey\")."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened milk drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Yoo-hoo, chocolate drink"
+},
+"0073390055165": {
+"b": "Trident",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: chewing gums), sweetened (acesulfame potassium, aspartame) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: chewing gums)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Trident\tOriginal Flavor Sugar Free Gum",
+"q": "26.6g"
+},
+"0075720000814": {
+"b": "Poland Spring",
+"f": {
+"id_soda,in_sugary_drink,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"mt_high_sugar_beverage": [
+"N",
+"No sugar or other sweetener added in the ingredients."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+]
+},
+"n": "poland spring",
+"q": "16.9 oz"
+},
+"0075856024098": {
+"b": "Klondike, Unilever",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (desserts), but the state has not published a definition we could find."
+],
+"mt_prepared_dessert": [
+"N",
+"Frozen or refrigerated, not a shelf-stable dessert.",
+1
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Chocolatey Coated & Ice Cream Loaded Bars"
+},
+"0076183003282": {
+"b": "snapple",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sugar) with no milk; \"sugar\" is listed before the juice, so juice is a minor ingredient."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sugar). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 24 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (21 g added sugar per serving)."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sugar)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "snapple apple",
+"q": "16 fl oz, 473 mL"
+},
+"0078000003154": {
+"b": "Dr Pepper, Dr Pepper Authentic Blend of 23 Flavores",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (high fructose corn syrup) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (high fructose corn syrup). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 26 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (39 g added sugar per serving)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (high fructose corn syrup)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (high fructose corn syrup)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (high fructose corn syrup)."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Dr Pepper",
+"q": "12 fl oz (355 ml)"
+},
+"0079200558338": {
+"b": "Nerds, Nestlé",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"Y",
+"Sold as candy (category: candies), sweetened (dextrose, sugar) and contains no flour."
+],
+"mt_candy,nd_candy,ne_candy,ok_candy,tx_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Nerds Candy - Rainbow",
+"q": "141g"
+},
+"0087684011898": {
+"b": "Kraft",
+"f": {
+"federal_alcohol": [
+"?",
+"No category or ingredient data for this barcode, so we can't confirm it is an eligible food."
+],
+"id_soda,in_sugary_drink,nd_sweetened_drink,ok_soft_drink,sst_soft_drink,tx_sweetened_drink": [
+"?",
+"Ingredient list missing, so we can't tell whether it is sweetened."
+],
+"mt_high_sugar_beverage": [
+"?",
+"Ingredient list missing, so we can't tell how it is sweetened."
+],
+"ne_soda": [
+"?",
+"Can't tell whether it is carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"va_carbonated_sweet": [
+"?",
+"Can't tell whether it is carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"Drink with no ingredient data; the state's definitions are not transcribed here yet."
+]
+},
+"n": "Capri-Sun Peach Mango Punch"
+},
+"0099900100873": {
+"b": "Butterfinger",
+"f": {
+"id_candy": [
+"N",
+"Contains flour (\"peanut flour\"); Idaho's definition excludes any preparation containing flour.",
+1
+],
+"in_candy": [
+"?",
+"Contains flour (\"peanut flour\"). The state's published definition doesn't say whether the multistate flour exception applies.",
+1
+],
+"mt_candy,nd_candy,ne_candy,ok_candy": [
+"Y",
+"Sold as candy (category: candies)."
+],
+"sst_candy": [
+"N",
+"Contains flour (\"peanut flour\"); the multistate (SST) definition excludes any preparation containing flour.",
+1
+],
+"tx_candy": [
+"?",
+"Sold as candy (category: candies) but contains flour (\"peanut flour\"). Texas's guidance lists candy bars without saying whether the multistate flour exception applies.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Butterfinger",
+"q": "1.9oz, 53.8 g"
+},
+"0611269818994": {
+"b": "Red Bull",
+"f": {
+"energy_generic": [
+"Y",
+"Sold as an energy drink (energy drinks).",
+1
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucrose, glucose) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucrose, glucose). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"Y",
+"About 9.5 mg caffeine per fl oz plus taurine."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 25 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_energy": [
+"Y",
+"Contains a listed stimulant (taurine)."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (38 g added sugar per serving)."
+],
+"ne_energy": [
+"Y",
+"Energy drink with stimulants, formulated for energy (energy drinks)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (sucrose, glucose)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucrose, glucose)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (sucrose, glucose)."
+],
+"watchlist": [
+"?",
+"May be covered (energy drink / sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Energy Drink",
+"q": "12 fl oz"
+},
+"0613008724818": {
+"b": "Arizona, Ferolito Vultaggio & Sons",
+"f": {
+"energy_generic": [
+"N",
+"Coffee or tea drink, not an energy drink."
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (cane sugar, honey) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (cane sugar, honey). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"N",
+"Coffee and tea drinks are excluded from Montana's energy-drink category."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 14 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_energy": [
+"Y",
+"Contains a listed stimulant (ginseng)."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (12 g sugar per serving, all of it added)."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (cane sugar, honey)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Arizona, green tea with ginseng and honey"
+},
+"0635985801566": {
+"b": "White Claw",
+"f": {
+"energy_generic,id_soda,in_sugary_drink,mt_energy,mt_high_sugar_beverage,nd_energy,nd_sweetened_drink,ne_energy,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Alcoholic drink; the federal alcohol rule covers it."
+],
+"federal_alcohol": [
+"Y",
+"Alcoholic beverage (alcoholic beverages). Alcohol is never SNAP-eligible."
+]
+},
+"n": "White Claw Hard Seltzer Peach"
+},
+"0719410500016": {
+"b": "",
+"f": {
+"federal_supplement": [
+"Y",
+"Vitamin or supplement (dietary supplements). Items with a Supplement Facts label are not SNAP-eligible."
+]
+},
+"n": "5 Hour energy berry regular strength single"
+},
+"0757528048082": {
+"b": "Takis",
+"f": {},
+"n": "Takis Fuego Fiesta Size Tortilla Chips",
+"q": "482g"
+},
+"0786162003546": {
+"b": "vitaminwater",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (fructose, cane sugar) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (fructose, cane sugar). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 10.4 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (22 g added sugar per serving)."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (fructose, cane sugar)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "vitaminwater acai blueberry pomegranate",
+"q": "16.9 fl oz"
+},
+"0810125970542": {
+"b": "Popsicle",
+"f": {
+"id_soda": [
+"N",
+"Powder or concentrate that must be prepared first (beverage preparations); excluded."
+],
+"in_sugary_drink": [
+"?",
+"Powder or concentrate (beverage preparations); Indiana's page doesn't say whether drink mixes count.",
+1
+],
+"mt_high_sugar_beverage": [
+"N",
+"Powder or concentrate (beverage preparations); Montana covers carbonated or flat-water drinks.",
+1
+],
+"nd_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (11 g added sugar per serving)."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"?",
+"Powder or concentrate (beverage preparations); Oklahoma excludes 'drinks prepared at home' but doesn't define mixes.",
+1
+],
+"sst_soft_drink": [
+"N",
+"Powder or concentrate (beverage preparations); the definition covers ready-to-drink beverages.",
+1
+],
+"tx_sweetened_drink": [
+"?",
+"Powder or concentrate (beverage preparations); Texas's guidance doesn't say whether drink mixes count.",
+1
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "LIQUID I.V. Hydration Multiplier",
+"q": "16 g"
+},
+"0850040427080": {
+"b": "Prime",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucralose, acesulfame potassium) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucralose, acesulfame potassium). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (sucralose, acesulfame potassium); Montana excludes artificially sweetened drinks."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucralose, acesulfame potassium)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "ICE POP PRIME Hydration Drink",
+"q": "500ml"
+},
+"0850057003024": {
+"b": "Millennium Products",
+"f": {
+"energy_generic": [
+"N",
+"Coffee or tea drink, not an energy drink."
+],
+"id_soda,sst_soft_drink": [
+"N",
+"No natural or artificial sweetener in the ingredients."
+],
+"in_sugary_drink": [
+"N",
+"Sweetened only by fruit or vegetable juice, which Indiana excludes."
+],
+"mt_energy": [
+"N",
+"Coffee and tea drinks are excluded from Montana's energy-drink category."
+],
+"mt_high_sugar_beverage": [
+"N",
+"No sugar or other sweetener added in the ingredients."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"N",
+"No added sugar or sweetener in the ingredients."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"N",
+"Not sweetened (plain water, unsweetened tea and similar are allowed)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+]
+},
+"n": "Gt's, organic raw kombucha, classic, gingerade"
+},
+"0856312002771": {
+"b": "fairlife",
+"f": {
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ok_soft_drink,sst_soft_drink,tx_sweetened_drink": [
+"N",
+"Contains milk or a milk substitute (\"milk\")."
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+]
+},
+"n": "2% Reduced Fat Ultra-filtered Milk",
+"q": "1.5 l"
+},
+"0857777004232": {
+"b": "RXBAR",
+"f": {
+"id_candy,in_candy,sst_candy": [
+"?",
+"A sweetened bar with no flour (energy bars) can meet the candy definition depending on how it is sold.",
+1
+],
+"mt_candy": [
+"N",
+"Granola, protein and meal-replacement bars are excluded."
+],
+"nd_candy,ne_candy,tx_candy": [
+"N",
+"Protein, granola and cereal bars are excluded (energy bars)."
+],
+"ok_candy": [
+"N",
+"Sold as a bar (energy bars), not as candy.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Chocolate Sea Salt RXBAR",
+"q": "1 bar (52g)"
+},
+"0858176002065": {
+"b": "BODYARMOR",
+"f": {
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (cane sugar) with no milk; \"cane sugar\" is listed before the juice, so juice is a minor ingredient.",
+1
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (cane sugar). Indiana has no juice-percentage exception."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 59 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"?",
+"Has added sugar (cane sugar) but the amount per serving is not stated.",
+1
+],
+"ne_soda": [
+"N",
+"Not carbonated; Nebraska's soda definition covers carbonated drinks only."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (cane sugar)."
+],
+"va_carbonated_sweet": [
+"N",
+"Not carbonated; Virginia only restricts carbonated drinks."
+],
+"watchlist": [
+"?",
+"May be covered (sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "BODYARMOR Sports Drink Strawberry Banana"
+},
+"0888109110932": {
+"b": "",
+"f": {
+"dessert_undefined": [
+"?",
+"Looks like a dessert (name says \"twinkies\"), but the state has not published a definition we could find."
+],
+"energy_generic,mt_energy,nd_energy,ne_energy": [
+"N",
+"Not an energy drink, estimated because the product has no category tags: the name says \"twinkies\"."
+],
+"federal_alcohol": [
+"?",
+"No category or ingredient data for this barcode, so we can't confirm it is an eligible food."
+],
+"id_candy,in_candy,mt_candy,nd_candy,sst_candy,tx_candy": [
+"N",
+"Not sold as candy, estimated because the product has no category tags: the name says \"twinkies\", a baked good or dessert."
+],
+"id_soda,in_sugary_drink,mt_high_sugar_beverage,nd_sweetened_drink,ne_soda,ok_soft_drink,sst_soft_drink,tx_sweetened_drink,va_carbonated_sweet": [
+"N",
+"Not a drink, estimated because the product has no category tags: the name says \"twinkies\"."
+],
+"mt_prepared_dessert": [
+"Y",
+"Packaged sweet food ready to eat (name says \"twinkies\")."
+],
+"ne_candy": [
+"N",
+"Cookies, cakes, toaster pastries, ice cream and bakery items are excluded."
+],
+"ok_candy": [
+"N",
+"Cookies, cakes and muffins are not candy under Oklahoma's guidance."
+],
+"watchlist": [
+"?",
+"May be covered (dessert); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Twinkies"
+},
+"0888849000418": {
+"b": "Quest",
+"f": {
+"federal_supplement": [
+"?",
+"Tagged as a supplement (dietary supplements) and also as a food. Look at the label: a 'Supplement Facts' panel means not SNAP-eligible, 'Nutrition Facts' means it can be."
+],
+"id_candy,in_candy,sst_candy": [
+"?",
+"A sweetened bar with no flour (protein bars) can meet the candy definition depending on how it is sold.",
+1
+],
+"mt_candy": [
+"N",
+"Granola, protein and meal-replacement bars are excluded."
+],
+"nd_candy,ne_candy,tx_candy": [
+"N",
+"Protein, granola and cereal bars are excluded (protein bars)."
+],
+"ok_candy": [
+"N",
+"Sold as a bar (protein bars), not as candy.",
+1
+],
+"watchlist": [
+"?",
+"May be covered (candy); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Quest Chocolate Brownie Protein Bar",
+"q": "60 g"
+},
+"0889392021318": {
+"b": "Celsius",
+"f": {
+"energy_generic": [
+"Y",
+"Sold as an energy drink (energy drink with sugar).",
+1
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucralose) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucralose). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"N",
+"No taurine, guarana, glucuronolactone, ginseng, yerba mate or other listed stimulant.",
+1
+],
+"mt_high_sugar_beverage": [
+"N",
+"Artificially sweetened (sucralose); Montana excludes artificially sweetened drinks."
+],
+"nd_energy": [
+"?",
+"Sold as an energy drink, but caffeine and stimulant data are missing."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Contains an artificial sweetener (sucralose); any amount counts."
+],
+"ne_energy": [
+"Y",
+"Energy drink with stimulants, formulated for energy (energy drink with sugar)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (sucralose)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucralose)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink sweetened with sucralose (diet and zero-sugar sodas count)."
+],
+"watchlist": [
+"?",
+"May be covered (energy drink / sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Celsius Sparkling Strawberry Guava",
+"q": "12oz"
+},
+"90162602": {
+"b": "Red Bull",
+"f": {
+"energy_generic": [
+"Y",
+"Sold as an energy drink (energy drinks).",
+1
+],
+"id_soda,sst_soft_drink": [
+"Y",
+"Sweetened drink (sucrose, glucose) with no milk."
+],
+"in_sugary_drink": [
+"Y",
+"Non-alcoholic drink with added sweetener (sucrose, glucose). Indiana has no juice-percentage exception."
+],
+"mt_energy": [
+"Y",
+"About 9.5 mg caffeine per fl oz plus taurine."
+],
+"mt_high_sugar_beverage": [
+"Y",
+"About 26 g sugar per 8 fl oz; Montana's line is more than 10 g."
+],
+"nd_energy": [
+"Y",
+"Contains a listed stimulant (taurine)."
+],
+"nd_sweetened_drink,tx_sweetened_drink": [
+"Y",
+"Added sugar at or above 5 g per serving (28 g added sugar per serving)."
+],
+"ne_energy": [
+"Y",
+"Energy drink with stimulants, formulated for energy (energy drinks)."
+],
+"ne_soda": [
+"Y",
+"Carbonated drink with a sweetening agent (sucrose, glucose)."
+],
+"ok_soft_drink": [
+"Y",
+"Sweetened beverage (sucrose, glucose)."
+],
+"va_carbonated_sweet": [
+"Y",
+"Carbonated drink with added sugar (sucrose, glucose)."
+],
+"watchlist": [
+"?",
+"May be covered (energy drink / sweetened drink); the state's definitions are not transcribed here yet."
+]
+},
+"n": "Red Bull Energy Drink",
+"q": "250 ml"
+}
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SNAP Register Cheat Sheet</title>
+  <meta name="description" content="Printable one-page summary of a state's SNAP food restrictions for the register, with common items. Not an official USDA or state determination.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Cpath d='M7 9v14M10 9v14M13 9v14M17 9v14M19 9v14M23 9v14M25 9v14' stroke='white' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap sheet">
+    <div class="row noprint" style="margin-bottom:12px">
+      <div class="grow">
+        <label for="state">State</label>
+        <select id="state"></select>
+      </div>
+      <div>
+        <label for="on">As of</label>
+        <input id="on" type="date">
+      </div>
+      <button type="button" id="print-btn">Print</button>
+      <a class="btn secondary" href="index.html">Back to lookup</a>
+    </div>
+    <main id="sheet"><p>Loading…</p></main>
+    <footer>
+      <p><strong>Not an official USDA or state determination.</strong> Examples come from crowd-sourced product data and can be wrong; when in doubt, read the package and follow your state's guidance. Not legal advice.</p>
+      <p class="noprint">Product data: Open Food Facts (ODbL). Rules: MIT. Built with AI agents (Claude Code) as part of the larcx-idea open-source factory. Reviewed by an independent agent before release; please report anything wrong.</p>
+    </footer>
+  </div>
+  <script type="module" src="assets/cheatsheet.js"></script>
+</body>
+</html>

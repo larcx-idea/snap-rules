@@ -1,0 +1,88 @@
+# Sample convenience-store products used for the demo and tests.
+# One barcode per line, optional comment after "#". Fetched from Open Food Facts by scripts/fetch_sample.py.
+# --- candy
+0040000424314  # Snickers 1.86 oz
+03424607       # Kit Kat 1.5 oz (UPC-E)
+03422900       # Kit Kat King Size (UPC-E)
+0040000004356  # Twix 1.79 oz
+03444009       # Reese's Peanut Butter Cups (UPC-E)
+0040000533214  # Peanut M&M's
+0040000580331  # Pretzel M&M's
+0034000002405  # Hershey's Milk Chocolate bar
+0040000140924  # Skittles Original
+0040000000518  # Starburst Original
+0070462098358  # Sour Patch Kids
+0010700556868  # Jolly Rancher Hard Candy
+0073390055165  # Trident sugar-free gum
+0040000422082  # 3 Musketeers
+0099900100873  # Butterfinger
+0079200558338  # Nerds
+0034000560028  # Twizzlers
+0040000004011  # Milky Way
+03412107       # Hershey's Kisses (UPC-E)
+# --- bars
+0016000289291  # Nature Valley Crunchy granola bar
+0857777004232  # RXBAR Chocolate Sea Salt
+0888849000418  # Quest protein bar
+# --- soft drinks
+04963406       # Coca-Cola 12 oz can (UPC-E)
+0049000028911  # Diet Coke (multipack)
+04965802       # Diet Coke 12 oz
+0049000042566  # Coca-Cola Zero Sugar
+01201303       # Pepsi 12 oz
+01208500       # Mountain Dew 12 oz
+04976400       # Sprite 20 oz
+07831504       # Dr Pepper 12 oz
+# --- energy drinks
+90162602       # Red Bull 250 ml (EAN-8)
+0611269818994  # Red Bull 12 oz
+0070847811169  # Monster Energy 16 oz
+0070847037965  # Monster Zero Ultra
+0719410500016  # 5-hour Energy
+0889392021318  # Celsius Sparkling
+# --- sports and hydration
+0052000135176  # Gatorade Thirst Quencher
+0052000043587  # Gatorade Zero
+0070074676081  # Pedialyte (ready to drink)
+0858176002065  # BODYARMOR
+0850040427080  # PRIME Hydration
+0810125970542  # Liquid I.V. powder
+# --- tea, juice and juice drinks
+0613008724818  # AriZona green tea with ginseng and honey
+0076183003282  # Snapple Apple
+0087684011898  # Capri-Sun
+0050200008801  # SunnyD
+0048500202753  # Tropicana orange juice
+0031200200266  # Ocean Spray cranberry juice cocktail
+04357403       # Kool-Aid liquid concentrate
+0786162003546  # vitaminwater
+# --- milk and milk-based
+0012000004520  # Starbucks Frappuccino bottled
+0028000246303  # Nesquik chocolate milk
+0025293001336  # Silk dark chocolate almond milk
+0072350020502  # Yoo-hoo
+0856312002771  # fairlife 2% milk
+0070074407050  # Ensure Original shake
+# --- water and others
+0012993441111  # LaCroix
+0012000171277  # bubly
+0075720000814  # Poland Spring water
+0850057003024  # GT's kombucha
+# --- desserts and bakery
+0044000060237  # Oreo
+0024300041013  # Oatmeal Creme Pies
+0888109110932  # Twinkies
+0038000222719  # Pop-Tarts Frosted Strawberry
+0024300041020  # Honey Buns
+0027000419823  # Snack Pack pudding
+0075856024098  # Klondike bars
+# --- staples
+0028400516464  # Doritos Nacho Cheese
+0028400323826  # Lay's Classic
+0016000275263  # Cheerios
+0051000271297  # Campbell's Chunky chicken noodle
+0757528048082  # Takis Fuego
+# --- never SNAP-eligible (federal)
+01811524       # Bud Light
+0635985801566  # White Claw
+0031604010799  # Nature Made B12

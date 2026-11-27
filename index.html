@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open SNAP Rules: barcode lookup</title>
+  <meta name="description" content="Free per-state SNAP food-restriction lookup: scan a barcode, pick a state, see whether it can be bought with SNAP and why. Not an official USDA or state determination.">
+  <meta name="theme-color" content="#1f5f8b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Cpath d='M7 9v14M10 9v14M13 9v14M17 9v14M19 9v14M23 9v14M25 9v14' stroke='white' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>Open SNAP Rules</h1>
+        <p class="tag">Scan or type a barcode, pick a state, get the verdict and the rule behind it.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Who is using this">
+        <button type="button" id="mode-cashier" aria-pressed="true">Cashier</button>
+        <button type="button" id="mode-shopper" aria-pressed="false">Shopper</button>
+      </div>
+    </header>
+
+    <p class="banner" id="disclaimer"><strong>Not an official USDA or state determination.</strong> Verdicts apply published waiver text to crowd-sourced product data and can be wrong. When in doubt, check the package and your state's guidance. This is not legal advice.</p>
+
+    <section class="card" aria-labelledby="lookup-h">
+      <h2 id="lookup-h" class="sr-only">Look up a product</h2>
+      <div class="row">
+        <div class="grow">
+          <label for="state">State</label>
+          <select id="state" aria-describedby="state-status"></select>
+        </div>
+      </div>
+      <p class="msg" id="state-status" aria-live="polite"></p>
+      <form id="lookup" class="row" style="margin-top:12px" autocomplete="off">
+        <div class="grow">
+          <label for="upc">Barcode (UPC or EAN)</label>
+          <input id="upc" type="text" inputmode="numeric" pattern="[0-9 ]*" maxlength="18" placeholder="e.g. 040000424314" required>
+        </div>
+        <button type="submit" id="check-btn">Check</button>
+        <button type="button" class="secondary" id="scan-btn" aria-controls="video-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3M7 8v8M10 8v8M13 8v8M17 8v8"/></svg>
+          Scan
+        </button>
+      </form>
+      <div class="video-wrap" id="video-wrap">
+        <video id="video" playsinline muted></video>
+        <div class="aim" aria-hidden="true"></div>
+        <button type="button" class="stop secondary" id="stop-scan" style="background:#fff">Stop</button>
+      </div>
+      <p class="msg" id="scan-msg" aria-live="polite"></p>
+      <div class="chips" id="examples" aria-label="Try an example"></div>
+      <details class="more">
+        <summary>More options</summary>
+        <div class="row" style="margin-top:10px">
+          <div class="grow">
+            <label for="on">Check as of date</label>
+            <input id="on" type="date">
+          </div>
+          <a class="btn secondary" id="sheet-link" href="cheatsheet.html">Printable cheat sheet</a>
+        </div>
+        <p class="msg">Rules are versioned by effective date, so you can see what applies before a change starts or after a court vacates a waiver.</p>
+      </details>
+    </section>
+
+    <section id="result" aria-live="polite"></section>
+
+    <footer>
+      <p id="data-line">Loading data…</p>
+      <p>Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a> (ODbL). Rules and code: MIT, <a id="repo-link" href="https://github.com/larcx-idea/snap-rules">github.com/larcx-idea/snap-rules</a>. No tracking; the camera image never leaves your phone.</p>
+      <p>Built with AI agents (Claude Code) as part of the larcx-idea open-source factory. Reviewed by an independent agent before release; please report anything wrong.</p>
+    </footer>
+  </div>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

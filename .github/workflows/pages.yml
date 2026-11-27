@@ -1,0 +1,54 @@
+name: Deploy lookup site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Build dataset from Open Food Facts"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # after a dataset build, deploy only if that build succeeded
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use the full Open Food Facts build if a dataset release exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download --repo "$GITHUB_REPOSITORY" --pattern 'web-data.tar.gz' --dir /tmp/web 2>/dev/null; then
+            mkdir -p /tmp/webdata && tar -xzf /tmp/web/web-data.tar.gz -C /tmp/webdata
+            SIZE_MB=$(du -sm /tmp/webdata | cut -f1)
+            echo "Full lookup data: ${SIZE_MB} MB"
+            # GitHub Pages sites are limited to 1 GB. Fail (the current site stays up) rather than deploy
+            # something that will be rejected or cut off.
+            if [ "$SIZE_MB" -gt 900 ]; then
+              echo "::error::Lookup data is ${SIZE_MB} MB, too close to the 1 GB GitHub Pages limit. Not deploying."
+              exit 1
+            fi
+            rm -rf data/web && mv /tmp/webdata data/web
+            echo "Deploying the full dataset build"
+          else
+            echo "No dataset release yet; deploying the bundled sample"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

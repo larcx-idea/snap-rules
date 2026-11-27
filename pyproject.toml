@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "snap-rules"
+version = "0.1.0"
+description = "Open, per-state, barcode-level SNAP food-restriction eligibility with a plain-English reason and citation for every verdict."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "larcx-idea contributors" }]
+keywords = ["snap", "ebt", "food-restriction", "waiver", "upc", "open-food-facts", "dataset"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+parquet = ["pyarrow>=14"]
+test = ["pytest>=8"]
+
+[project.scripts]
+snap-rules = "snap_rules.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/larcx-idea/snap-rules"
+Issues = "https://github.com/larcx-idea/snap-rules/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/snap_rules"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/snap_rules", "tests", "README.md", "LICENSE", "DATA_LICENSE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

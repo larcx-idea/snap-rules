@@ -1,0 +1,25 @@
+name: State rule change
+description: A state's restriction started, changed, or was vacated; or a definition is wrong.
+title: "[rule] "
+labels: ["rules"]
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+      description: New effective date, new category, court ruling, corrected definition...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (URL)
+      description: State agency page, USDA FNS page, waiver PDF or court order.
+    validations:
+      required: true

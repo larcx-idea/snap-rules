@@ -1,0 +1,49 @@
+name: Missing or wrong product
+description: A barcode is missing, or the verdict for a product looks wrong.
+title: "[product] "
+labels: ["product"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Please don't include personal information (names, EBT card numbers, receipts with account details).
+  - type: input
+    id: upc
+    attributes:
+      label: Barcode (UPC/EAN)
+      placeholder: "040000424314"
+    validations:
+      required: true
+  - type: input
+    id: state
+    attributes:
+      label: State
+      placeholder: "ID"
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product name and size
+      placeholder: "Snickers 1.86 oz"
+  - type: textarea
+    id: shown
+    attributes:
+      label: What the lookup showed
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+      description: For example "the register rejected it", "the state's list says otherwise", or "ingredients changed". Links to the state's guidance help a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are a
+      options:
+        - Store owner or cashier
+        - SNAP shopper
+        - POS or software vendor
+        - Grocer or convenience-store association
+        - Other

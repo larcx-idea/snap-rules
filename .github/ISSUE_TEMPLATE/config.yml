@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: USDA FNS SNAP food restriction waivers
+    url: https://www.fns.usda.gov/snap/waivers/foodrestriction
+    about: The official list of state waivers.
